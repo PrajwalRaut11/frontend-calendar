@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Team Meeting",
+    "date": "2025-11-05",
+    "time": "10:00 AM",
+    "duration": "1h",
+    "type": "Meeting"
+  },
+  {
+    "title": "Marketing Review",
+    "date": "2025-11-10",
+    "time": "2:00 PM",
+    "duration": "2h",
+    "type": "Marketing"
+  },
+  {
+    "title": "Workshop: UI Design",
+    "date": "2025-11-12",
+    "time": "3:00 PM",
+    "duration": "1.5h",
+    "type": "Workshop"
+  },
+  {
+    "title": "Client Review",
+    "date": "2025-11-18",
+    "time": "11:00 AM",
+    "duration": "1h",
+    "type": "Review"
+  },
+  {
+    "title": "Strategy Call",
+    "date": "2025-11-25",
+    "time": "4:00 PM",
+    "duration": "1h",
+    "type": "Meeting"
+  }
+]
